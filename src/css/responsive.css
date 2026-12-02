@@ -1,0 +1,16 @@
+/* Phones and small tablets */
+@media (max-width: 768px) {
+  #menu-btn { display: inline-block; }
+  #menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--card); border-bottom: 1px solid var(--border); }
+  #menu.open { display: flex; }
+  #menu a { padding: 14px 24px; }
+  .hero { flex-direction: column-reverse; text-align: center; padding-top: 50px; }
+  .hero h1 { font-size: 2.2rem; }
+  .hero img { width: 200px; height: 200px; }
+  .hero p.muted { margin-left: auto; margin-right: auto; }
+}
+@media (max-width: 480px) {
+  .title { font-size: 1.6rem; }
+  .grid { grid-template-columns: 1fr; }
+  .btn, .tab { min-height: 44px; }
+}
